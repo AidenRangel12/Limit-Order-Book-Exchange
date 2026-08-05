@@ -1,0 +1,32 @@
+# Build
+build/
+cmake-build-*/
+*.o
+*.so
+*.a
+compile_commands.json
+
+# Python (agents side)
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Secrets — you have LLM API keys
+.env
+.env.local
+*.key
+
+# Local Claude notes
+CLAUDE.local.md
+
+# Logs / sim output
+*.log
+logs/
+data/*.csv
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
