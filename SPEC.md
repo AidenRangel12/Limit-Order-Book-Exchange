@@ -1,7 +1,7 @@
 # SPEC.md — Limit Order Book Matching Engine (C++)
 
 **Status:** v1.0 — written before implementation
-**Purpose:** This document defines the exact behavior of the matching engine. Every rule here becomes a unit test. Every "Rationale" note is an interview answer.
+**Purpose:** This document defines the exact behavior of the matching engine. Every rule here becomes a unit test.
 
 ---
 
