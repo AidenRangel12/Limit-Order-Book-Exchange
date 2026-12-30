@@ -42,6 +42,13 @@ clang++ -std=c++20 -O0 -g "-fsanitize=address,undefined" -Iinclude src/order_boo
 .\build\tests.exe
 ```
 
+Event log tests (schema and column meanings: [event_log.hpp](include/lob/event_log.hpp)):
+
+```powershell
+clang++ -std=c++20 -O0 -g "-fsanitize=address,undefined" -Iinclude src/order_book.cpp tests/test_event_log.cpp -o build/event_log_tests.exe
+.\build\event_log_tests.exe
+```
+
 Fuzz test (options: `--seed`, `--ops`, `--stop`, `--every`, `--verbose`):
 
 ```powershell
